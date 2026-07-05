@@ -68,3 +68,4 @@ Production recommendation:
 ## Before Publishing
 
 Replace `support@example.com` in `support.html` and `privacy.html` with a real support email address.
+Updated for GitHub Pages.
