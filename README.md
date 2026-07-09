@@ -7,6 +7,7 @@ Official website, support page, and privacy policy for Calc Memo.
 - `index.html`
 - `support.html`
 - `privacy.html`
+- `terms.html`
 - `app-ads.txt`
 
 ## GitHub Pages
@@ -23,6 +24,7 @@ After publishing, use these URLs in App Store Connect:
 
 - Support URL: `https://iori1116.github.io/calc-memo-site/support.html`
 - Privacy Policy URL: `https://iori1116.github.io/calc-memo-site/privacy.html`
+- Terms of Use URL: `https://iori1116.github.io/calc-memo-site/terms.html`
 
 If your GitHub Pages username or repository name is different, replace the URL accordingly.
 
@@ -68,4 +70,3 @@ Production recommendation:
 ## Before Publishing
 
 Replace `support@example.com` in `support.html` and `privacy.html` with a real support email address.
-Updated for GitHub Pages.
