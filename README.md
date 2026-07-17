@@ -1,6 +1,6 @@
-# Calc Memo Website
+# Private Memo Box Website
 
-Official website, support page, and privacy policy for Calc Memo.
+Official website, support page, privacy policy, and terms for Private Memo Box.
 
 ## Pages
 
@@ -12,7 +12,7 @@ Official website, support page, and privacy policy for Calc Memo.
 
 ## GitHub Pages
 
-1. Create a repository named `calc-memo-site`.
+1. Create or update the GitHub Pages repository.
 2. Upload all files in this folder.
 3. Open repository Settings.
 4. Go to Pages.
@@ -64,7 +64,7 @@ https://iori1116.github.io/calc-memo-site/app-ads.txt
 
 Production recommendation:
 
-1. Use a custom domain such as `https://calcmemo.app/`, and publish this site at the domain root.
+1. Use a custom domain and publish this site at the domain root.
 2. Or create a GitHub Pages user site repository named `iori1116.github.io`, and place `app-ads.txt` at its root.
 
 ## Before Publishing
