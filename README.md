@@ -22,9 +22,9 @@ Official website, support page, privacy policy, and terms for Private Memo Box.
 
 After publishing, use these URLs in App Store Connect:
 
-- Support URL: `https://iori1116.github.io/calc-memo-site/support.html`
-- Privacy Policy URL: `https://iori1116.github.io/calc-memo-site/privacy.html`
-- Terms of Use URL: `https://iori1116.github.io/calc-memo-site/terms.html`
+- Support URL: `https://iori1116.github.io/private-memo-box-site/support.html`
+- Privacy Policy URL: `https://iori1116.github.io/private-memo-box-site/privacy.html`
+- Terms of Use URL: `https://iori1116.github.io/private-memo-box-site/terms.html`
 
 If your GitHub Pages username or repository name is different, replace the URL accordingly.
 
@@ -47,7 +47,7 @@ Important: AdMob crawls `app-ads.txt` from the root of the developer website hos
 If your App Store marketing URL is:
 
 ```text
-https://iori1116.github.io/calc-memo-site/
+https://iori1116.github.io/private-memo-box-site/
 ```
 
 AdMob will usually check:
@@ -59,7 +59,7 @@ https://iori1116.github.io/app-ads.txt
 not:
 
 ```text
-https://iori1116.github.io/calc-memo-site/app-ads.txt
+https://iori1116.github.io/private-memo-box-site/app-ads.txt
 ```
 
 Production recommendation:
